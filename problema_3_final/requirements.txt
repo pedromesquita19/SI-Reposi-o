@@ -1,0 +1,6 @@
+ucimlrepo
+numpy
+pandas
+scikit-learn
+matplotlib
+openpyxl
